@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# Testing
+coverage/
+
+# Misc
+*.log
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
+brain/
